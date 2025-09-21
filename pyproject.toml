@@ -1,0 +1,16 @@
+[tool.poetry]
+name = "smolagents-demo"
+version = "0.1.0"
+description = ""
+authors = ["Anwesh43 <anweshthecool0@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.13"
+smolagents = {extras = ["toolkit"], version = "^1.21.3"}
+python-dotenv = "^1.1.1"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
